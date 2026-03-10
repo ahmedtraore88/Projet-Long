@@ -1,0 +1,215 @@
+
+[Producer]
+id =  
+modalityType =  
+Producer =  
+ToIniVersion =  
+
+[Diodes]
+Model =  
+Method =  
+N = 0 
+lambda = [650.000000 550.000000 465.000000 -1.000000] nm
+d = 0 mm
+DeltaX = 0 mm
+DeltaY = 0 mm
+theta = 0 deg
+
+[Camera]
+Name = IDS 
+Pitch = 0 um
+DimInPixelX = 0 
+DimInPixelY = 0 
+MirroringX = false 
+MirroringY = false 
+Dynamic = 16 
+AutoExposure = false 
+
+[Lens]
+Magnification = 0 
+NA = 0 
+deltaZ = 0 um
+
+[CoverGlass]
+Thickness = 0 mm
+OpticalIndex = 1 
+
+[GlassSlide]
+Thickness = 1 mm
+OpticalIndex = 1.5168 
+
+[ParamReconstruction]
+TFCoverGlass = false 
+NbLoop = 1 
+LoopMethod = Overall 
+I_RGBW = [0 255 0 0] 
+
+[TiffFormat]
+StackDepth = 13 
+Dynamic = 16 
+
+[Comments]
+Comments =  
+
+[Info]
+ = 
+[LEDMATRIX]
+model: <leidaRing_RGB>
+PitchX: -1mm; PitchY: -1mm;
+
+Led[1] : X= 0.00; Y= 0.00; Z=0;
+Led[2] : X= 1.00; Y= 0.00; Z=0;
+Led[3] : X= 0.50; Y= -0.87; Z=0;
+Led[4] : X= -0.50; Y= -0.87; Z=0;
+Led[5] : X= -1.00; Y= 0.00; Z=0;
+Led[6] : X= -0.50; Y= 0.87; Z=0;
+Led[7] : X= 0.50; Y= 0.87; Z=0;
+Led[8] : X= 2.00; Y= 0.00; Z=0;
+Led[9] : X= 1.73; Y= -1.00; Z=0;
+Led[10] : X= 1.00; Y= -1.73; Z=0;
+Led[11] : X= -0.00; Y= -2.00; Z=0;
+Led[12] : X= -1.00; Y= -1.73; Z=0;
+Led[13] : X= -1.73; Y= -1.00; Z=0;
+Led[14] : X= -2.00; Y= 0.00; Z=0;
+Led[15] : X= -1.73; Y= 1.00; Z=0;
+Led[16] : X= -1.00; Y= 1.73; Z=0;
+Led[17] : X= 0.00; Y= 2.00; Z=0;
+Led[18] : X= 1.00; Y= 1.73; Z=0;
+Led[19] : X= 1.73; Y= 1.00; Z=0;
+Led[20] : X= 3.00; Y= 0.00; Z=0;
+Led[21] : X= 2.77; Y= -1.15; Z=0;
+Led[22] : X= 2.12; Y= -2.12; Z=0;
+Led[23] : X= 1.15; Y= -2.77; Z=0;
+Led[24] : X= -0.00; Y= -3.00; Z=0;
+Led[25] : X= -1.15; Y= -2.77; Z=0;
+Led[26] : X= -2.12; Y= -2.12; Z=0;
+Led[27] : X= -2.77; Y= -1.15; Z=0;
+Led[28] : X= -3.00; Y= 0.00; Z=0;
+Led[29] : X= -2.77; Y= 1.15; Z=0;
+Led[30] : X= -2.12; Y= 2.12; Z=0;
+Led[31] : X= -1.15; Y= 2.77; Z=0;
+Led[32] : X= 0.00; Y= 3.00; Z=0;
+Led[33] : X= 1.15; Y= 2.77; Z=0;
+Led[34] : X= 2.12; Y= 2.12; Z=0;
+Led[35] : X= 2.77; Y= 1.15; Z=0;
+Led[36] : X= 4.00; Y= 0.00; Z=0;
+Led[37] : X= 3.86; Y= -1.04; Z=0;
+Led[38] : X= 3.46; Y= -2.00; Z=0;
+Led[39] : X= 2.83; Y= -2.83; Z=0;
+Led[40] : X= 2.00; Y= -3.46; Z=0;
+Led[41] : X= 1.04; Y= -3.86; Z=0;
+Led[42] : X= -0.00; Y= -4.00; Z=0;
+Led[43] : X= -1.04; Y= -3.86; Z=0;
+Led[44] : X= -2.00; Y= -3.46; Z=0;
+Led[45] : X= -2.83; Y= -2.83; Z=0;
+Led[46] : X= -3.46; Y= -2.00; Z=0;
+Led[47] : X= -3.86; Y= -1.04; Z=0;
+Led[48] : X= -4.00; Y= 0.00; Z=0;
+Led[49] : X= -3.86; Y= 1.04; Z=0;
+Led[50] : X= -3.46; Y= 2.00; Z=0;
+Led[51] : X= -2.83; Y= 2.83; Z=0;
+Led[52] : X= -2.00; Y= 3.46; Z=0;
+Led[53] : X= -1.04; Y= 3.86; Z=0;
+Led[54] : X= 0.00; Y= 4.00; Z=0;
+Led[55] : X= 1.04; Y= 3.86; Z=0;
+Led[56] : X= 2.00; Y= 3.46; Z=0;
+Led[57] : X= 2.83; Y= 2.83; Z=0;
+Led[58] : X= 3.46; Y= 2.00; Z=0;
+Led[59] : X= 3.86; Y= 1.04; Z=0;
+
+
+[LEDSEQUENCE]
+GRP[1] = [ 1 ]
+GRP[2] = [ 8 ]
+GRP[3] = [ 9 ]
+GRP[4] = [ 10 ]
+GRP[5] = [ 11 ]
+GRP[6] = [ 12 ]
+GRP[7] = [ 13 ]
+GRP[8] = [ 14 ]
+GRP[9] = [ 15 ]
+GRP[10] = [ 16 ]
+GRP[11] = [ 17 ]
+GRP[12] = [ 18 ]
+GRP[13] = [ 19 ]
+ 
+
+
+[TiffStack1]
+Index = 1 
+Exposure = 15002.4 ms
+Gain = 0 
+DZ = 0 um
+>>SEQ = 1; LEDs = [ 1 ]; i1 = 255; COLORbalance = [ 0 255 0 ];
+[TiffStack2]
+Index = 2 
+Exposure = 15002.4 ms
+Gain = 0 
+DZ = 0 um
+>>SEQ = 2; LEDs = [ 8 ]; i1 = 255; COLORbalance = [ 0 255 0 ];
+[TiffStack3]
+Index = 3 
+Exposure = 15002.4 ms
+Gain = 0 
+DZ = 0 um
+>>SEQ = 3; LEDs = [ 9 ]; i1 = 255; COLORbalance = [ 0 255 0 ];
+[TiffStack4]
+Index = 4 
+Exposure = 15002.4 ms
+Gain = 0 
+DZ = 0 um
+>>SEQ = 4; LEDs = [ 10 ]; i1 = 255; COLORbalance = [ 0 255 0 ];
+[TiffStack5]
+Index = 5 
+Exposure = 15002.4 ms
+Gain = 0 
+DZ = 0 um
+>>SEQ = 5; LEDs = [ 11 ]; i1 = 255; COLORbalance = [ 0 255 0 ];
+[TiffStack6]
+Index = 6 
+Exposure = 15002.4 ms
+Gain = 0 
+DZ = 0 um
+>>SEQ = 6; LEDs = [ 12 ]; i1 = 255; COLORbalance = [ 0 255 0 ];
+[TiffStack7]
+Index = 7 
+Exposure = 15002.4 ms
+Gain = 0 
+DZ = 0 um
+>>SEQ = 7; LEDs = [ 13 ]; i1 = 255; COLORbalance = [ 0 255 0 ];
+[TiffStack8]
+Index = 8 
+Exposure = 15002.4 ms
+Gain = 0 
+DZ = 0 um
+>>SEQ = 8; LEDs = [ 14 ]; i1 = 255; COLORbalance = [ 0 255 0 ];
+[TiffStack9]
+Index = 9 
+Exposure = 15002.4 ms
+Gain = 0 
+DZ = 0 um
+>>SEQ = 9; LEDs = [ 15 ]; i1 = 255; COLORbalance = [ 0 255 0 ];
+[TiffStack10]
+Index = 10 
+Exposure = 15002.4 ms
+Gain = 0 
+DZ = 0 um
+>>SEQ = 10; LEDs = [ 16 ]; i1 = 255; COLORbalance = [ 0 255 0 ];
+[TiffStack11]
+Index = 11 
+Exposure = 15002.4 ms
+Gain = 0 
+DZ = 0 um
+>>SEQ = 11; LEDs = [ 17 ]; i1 = 255; COLORbalance = [ 0 255 0 ];
+[TiffStack12]
+Index = 12 
+Exposure = 15002.4 ms
+Gain = 0 
+DZ = 0 um
+>>SEQ = 12; LEDs = [ 18 ]; i1 = 255; COLORbalance = [ 0 255 0 ];
+[TiffStack13]
+Index = 13 
+Exposure = 15002.4 ms
+Gain = 0 
+DZ = 0 um
+>>SEQ = 13; LEDs = [ 19 ]; i1 = 255; COLORbalance = [ 0 255 0 ];

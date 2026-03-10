@@ -1,0 +1,45 @@
+task: deblur
+seed: 42
+
+noise_level_img: 3 # 12.75
+noise_level_model: noise_level_img
+model_name: 256x256_diffusion_uncond                #  256x256_diffusion_microscopy_step100    256x256_diffusion_microscopy_new  256x256_diffusion_microscopy  256x256_diffusion_uncond  diffusion_ffhq_10m
+testset_name: demo_test
+num_train_timesteps: 1000 # 1000
+iter_num: 100  # 100
+iter_num_U: 1
+batch_size: 1   # 16
+patch_size: 256
+patch_overlap: 32
+
+save_L: true
+save_E: true
+
+lambda_: 15  # 1
+zeta: 0.2
+sub_1_analytic: true
+log_process: false
+ddim_sample: false
+model_output_type: pred_xstart
+generate_mode: DiffPIR
+skip_type: uniform    # quad
+eta: 0
+guidance_scale: 1.0 # effective guidance scale
+n_channels: 3
+cwd: ''
+
+calc_LPIPS: false  # true
+beta_start: 0.0001
+beta_end: 0.02
+
+noise_init_img: 3    # max : put a value close to noise_level_img, e.g., 12.75
+skip_noise_model_t: true  # false : true to make it faster
+
+
+# deblur
+sf: 1
+use_DIY_kernel: true
+blur_mode: 'Gaussian'          # Gaussian; motion      
+kernel_size: 61   # 31
+kernel_std: 1.6   # 1.6
+

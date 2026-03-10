@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv310/
+.venv310/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Modèles lourds 
+FineTuning/DiffPIR/model_zoo/*.pt
+FineTuning/DiffPIR/model_zoo/finetune_checkpoints/
+FineTuning/DiffPIR/n2n_checkpoints/
+
+# .py files
+FineTuning/DiffPIR/train_n2n.py
+
+# Résultats (potentiellement très lourds)
+FineTuning/DiffPIR/results/
+
+# Datasets bruts (fichiers .tif trop lourds pour GitHub > 100MB)
+*.tif
+dataset/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# books .pdf
+*.pdf
